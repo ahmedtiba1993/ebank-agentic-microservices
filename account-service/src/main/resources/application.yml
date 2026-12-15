@@ -1,0 +1,29 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: account-service
+
+  # In-memory H2 database for local execution and tests
+  datasource:
+    url: jdbc:h2:mem:account-db;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+
+  # Disable Config Server and Eureka Client locally when unavailable
+  cloud:
+    config:
+      enabled: false
+
+eureka:
+  client:
+    enabled: false
