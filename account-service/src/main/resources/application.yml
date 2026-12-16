@@ -24,6 +24,13 @@ spring:
     config:
       enabled: false
 
+  ai:
+    mcp:
+      server:
+        name: account-service-mcp
+        version: 1.0.0
+        protocol: streamable
+
 eureka:
   client:
     enabled: false
